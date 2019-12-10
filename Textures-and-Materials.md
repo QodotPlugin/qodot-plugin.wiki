@@ -1,12 +1,12 @@
-### Format
+## Format
 
 .map files store textures as per-face string names in the format `texture-group/texture-name`
 
 These are used to look up actual texture assets at runtime and apply them to mesh geometry during generation.
 
-### Qodot
+## Qodot
 
-#### Basic Texturing
+### Basic Texturing
 
 Qodot uses the string names stored in a .map file to look up textures from the project's `res://` directory and apply them to the appropriate faces during build-time.
 
@@ -16,15 +16,15 @@ For example, take the screenshot below: Qodot will parse this file layout as `ba
 
 ![](https://i.ibb.co/St92J3R/basic-texturing.png)
 
-##### Note
+#### Note
 
 Qodot will ignore any textures stored in the root texture directory. This mirrors the behavior of TrenchBroom, and is reflective of the Quake map format storing textures inside named WAD files.
 
-#### Default Material
+### Default Material
 
 As textures need to be applied to a material in order to be displayed on a mesh, Qodot generates the appropriate materials for any found textures. By default, this is a raw `SpatialMaterial` instance created with `SpatialMaterial.new()`, but can be overridden with the `Default Material` property. If set, Qodot will plug the texture into its Albedo slot before applying it to the appropriate face.
 
-#### Material Overrides
+### Material Overrides
 
 The default material can be overridden per-texture by creating a Material resource and saving it with an identical name next to the texture in question. The extension used for material resource files is controlled with the `Material Extension` property on QodotMap.
 
@@ -40,7 +40,7 @@ Material override resources can be any subclass of Material applicable to 3D mes
 
 Unlike the default material specific on the QodotMap, no parameters will be injected into overridden instances - the user is expected to pre-configure these in the editor.
 
-#### Automatic PBR Texturing
+### Automatic PBR Texturing
 
 Qodot supports automatic application of PBR materials provided as sets of loose texture files. In order to use the automatic PBR workflow, create a folder of the same name next to your texture file and populate it with the following PBR channel textures:
 
