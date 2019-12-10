@@ -74,8 +74,7 @@ Qodot adds palette.lmp and texture WAD import support to the Godot editor, allow
 
 `.lmp` and `.wad` files will be automatically imported upon adding them to a project, and their contents can be viewed directly by double-clicking on their resources in the FileSystem tab:
 
-![](https://i.ibb.co/DQ30Gpk/palette-import.png)
-![](https://i.ibb.co/C1SFkyy/wad-import.png)
+![](https://i.ibb.co/DQ30Gpk/palette-import.png) ![](https://i.ibb.co/C1SFkyy/wad-import.png)
 
 To use a set of WAD files with QodotMap, simply add them to its Texture Wads property in the inspector:
 
