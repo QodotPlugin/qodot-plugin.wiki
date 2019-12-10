@@ -5,6 +5,7 @@
 * [Default Material](#default-material)
 * [Material Overrides](#material-overrides)
 * [Automatic PBR Texturing](#automatic-pbr-texturing)
+* [WAD File Support](#wad-file-support)
 
 ### Format
 
@@ -66,3 +67,22 @@ Below is a working example of automatic PBR texturing; `military-panel.png` will
 #### Note
 
 This workflow is intended to be used for quick pre-visualization of PBR textures. While it lacks the fine-grained control that comes with defining an override material for each one, it shortens the time between importing a new set of PBR textures and being able to see them applied to your map geometry.
+
+### WAD File Support
+
+Qodot adds palette.lmp and texture WAD import support to the Godot editor, allowing textures to be extracted and converted to RGB for in-engine use.
+
+`.lmp` and `.wad` files will be automatically imported upon adding them to a project, and their contents can be viewed directly by double-clicking on their resources in the FileSystem tab:
+
+![](https://i.ibb.co/DQ30Gpk/palette-import.png)
+![](https://i.ibb.co/C1SFkyy/wad-import.png)
+
+To use a set of WAD files with QodotMap, simply add them to its Texture Wads property in the inspector:
+
+![](https://i.ibb.co/sQJ7pCb/godot-map-wad-file.png)
+
+Upon clicking reload, the texture loader will scan each WAD for textures present in the map and load them as appropriate.
+
+#### Note
+
+As the palette.lmp file from Quake was released into the public domain, it's included with Qodot to simplify the import of common texture WADs.
