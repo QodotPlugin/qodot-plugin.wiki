@@ -1,10 +1,16 @@
-## Format
+### Table of Contents
+
+* [Format](#format)
+* [Basic Texturing](#basic-texturing)
+* [Default Material](#default-material)
+* [Material Overrides](#material-overrides)
+* [Automatic PBR Texturing](#automatic-pbr-texturing)
+
+### Format
 
 .map files store textures as per-face string names in the format `texture-group/texture-name`
 
 These are used to look up actual texture assets at runtime and apply them to mesh geometry during generation.
-
-## Qodot
 
 ### Basic Texturing
 
