@@ -1,3 +1,5 @@
+##### Note: The following is out-of-date as of 1.4.0 and needs to be updated.
+
 ## Implementation
 
 ### QodotMap
