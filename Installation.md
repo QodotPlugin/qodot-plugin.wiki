@@ -6,7 +6,7 @@ Qodot can also be added to a project manually by copying `addons/qodot/` from th
 
 Once added to a project, enable it in Project Settings and you'll be ready to build maps:
 
-![](https://i.ibb.co/Q97W5Cs/install-enable.png)
+![](https://i.ibb.co/xMFXDyB/install-enable.png)
 
 ### Note
 
