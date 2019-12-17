@@ -1,4 +1,4 @@
-Qodot's build system is driven by QodotMap, and uses subclasses of QodotBuildPipeline and QodotBuildStep to govern the series of actions that needs to be undertaken in order to convert a `.map` file into usable scene geometry.
+Qodot's build system is driven by `QodotMap`, and uses subclasses of `QodotBuildPipeline` and `QodotBuildStep` to govern the series of actions that needs to be undertaken in order to convert a `.map` file into usable scene geometry.
 
 ## QodotBuildPipeline
 
@@ -41,6 +41,46 @@ If `true` is returned, `_finalize` will be invoked for this build step once all 
 
 Runs the business logic for this build step in the build system's thread pool. Parameters requested in `get_build_params()` will be available in `context`.
 
+Any keys in the returned Dictionary will be recursively added to the build context for usage by future build steps.
+If the returned Dictionary contains a `nodes` key, that key's value will be treated as an 'attach path' and used to programmatically attach nodes to the QodotMap editor tree.
+
 `func _finalize(context: Dictionary) -> Dictionary`
 
 Runs the finalization for this build step on the main thread. Parameters requested in `get_build_params()` will be available in `context`. Primarily used for thread-unsafe actions, such as instantiating visual or physics resources.
+
+Any keys in the returned Dictionary will be recursively added to the build context for usage by future build steps.
+If the returned Dictionary contains a `nodes` key, that key's value will be treated as an 'attach path' and used to programmatically attach nodes to the QodotMap editor tree.
+
+### Attach Paths
+
+A basic path to attach a single node to the QodotMap instance would look like this:
+
+`return {
+    'nodes': {
+        'my_unique_node_key': node_instance
+    }
+}`
+
+This would cause `node_instance` to be attached to QodotMap on build step completion, and makes it available as a parent for nodes returned by future pipeline steps.
+
+Attaching a node to a parent generated in a previous step would look like this:
+
+`return {
+    'nodes': {
+        'my_unique_node_key': {
+            'my_unique_child_key': child_instance
+        }
+    }
+}`
+
+This would cause `child_instance` to be attached to the `node_instance` created above using its `my_unique_node_key` key in the `nodes` Dictionary.
+
+By using the entity and brush keys made available to build steps, many nodes can be attached to one parent in parallel:
+
+`return {
+    'nodes': {
+        'my_unique_node_key': {
+            get_entity_brush_key(entity_idx, brush_idx): node_created_per_brush
+        }
+    }
+}`
