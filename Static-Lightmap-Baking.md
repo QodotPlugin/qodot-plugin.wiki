@@ -10,6 +10,9 @@ There are some limitations to be mindful of when doing this:
   - This means large maps are infeasible to bake lighting for using the single-mesh visual pipelines.
     - Grouping rooms into entities and using a per-entity visual pipeline is the recommended structure for large maps
 
+- BakedLightmap volumes need to have their Image Path property manually set to separate folders
+  - Lightmaps are saved alongside the scene file by default, which causes overwrites
+
 - The editor will only update multiple lightmap volumes on scene reload
   - Be sure to save and reload your scene after baking multiple volumes in order to see correct results
 
