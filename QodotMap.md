@@ -2,7 +2,7 @@ QodotMap is the main user-facing element of Qodot. It reads a *.map* file from d
 
 # Properties
 
-# Reload
+## Reload
 
 Regenerates the map when clicked.
 
