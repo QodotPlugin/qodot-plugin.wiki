@@ -7,7 +7,7 @@ Welcome to the Qodot wiki.
 * [QodotMap](https://github.com/ShiftyAxel/Qodot/wiki/QodotMap)
 * [Textures](https://github.com/ShiftyAxel/Qodot/wiki/Textures)
 * [Textures](https://github.com/ShiftyAxel/Qodot/wiki/Static-Lightmap-Baking)
-* [Extending Qodot](https://github.com/ShiftyAxel/Qodot/wiki/Build-System)
+* [Build System](https://github.com/ShiftyAxel/Qodot/wiki/Build-System)
 * [Spawning Custom Entities](https://github.com/ShiftyAxel/Qodot/wiki/Spawning-Custom-Entities)
 * [.map files](https://github.com/ShiftyAxel/Qodot/wiki/.map-files)
 * [TrenchBroom](https://github.com/ShiftyAxel/Qodot/wiki/TrenchBroom)
