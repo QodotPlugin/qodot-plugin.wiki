@@ -1,14 +1,12 @@
-### QodotMap
+QodotMap is the main user-facing element of Qodot. It reads a *.map* file from disk and turns it into usable level geometry and entity nodes.
 
-QodotMap is the main user-facing element of Qodot- it takes a QuakeMapFile object imported from a *.map* file and turns it into usable level geometry and entity nodes.
+# Properties
 
-#### Properties
-
-##### Reload
+# Reload
 
 Regenerates the map when clicked.
 
-##### Mode
+## Mode
 
 Decides how the *.map* file should be rendered.
 
@@ -16,19 +14,19 @@ Decides how the *.map* file should be rendered.
 - *Face Point*s - Debug visualization of intersecting plane vertices
 - *Brush Meshes* - Full mesh representation with collision
 
-##### Inverse Scale Factor
+## Inverse Scale Factor
 
 Used to convert from Quake units to arbitrary scene units; map coordinates are divided by this value during conversion into meshes.
 
 The default of *16* is a best-effort mapping from Quake 3's *1 Unit = ~1 Inch* coordinates to Godot's preferred metric measurement.
 
-##### Autoload Map Path
+## Autoload Map Path
 
 The file path to your map.
 
 ex. *res://Maps/MyMap.map*
 
-##### Base Texture Path
+## Base Texture Path
 
 The base search path for textures defined in the map file.
 
@@ -36,18 +34,12 @@ Quake maps use an extensionless '[package]/[texture]' format, so textures should
 
 ex. *res://Textures/base/my-texture.png*
 
-##### Texture Extension
+## Texture Extension
 
 The file extension appended to quake-format texture names. Plain image formats are recommended for easy interoperation with map editors.
 
 ex: *.png*, *.jpg* or *.tres*
 
-##### Entity Mapper
+## Entity Mapper
 
 A script reference to the QodotEntityMapper-derived class used to spawn custom nodes.
-
-### QodotEntityMapper
-
-QodotEntityMapper is assigned to QodotMap as a Script reference, and used to spawn custom nodes for map entities.
-
-The default behaviour returns a Position3D node for anything that isn't the worldspawn or a classname containing 'trigger'.
