@@ -1,3 +1,7 @@
+Note: The following is out-of-date as of 1.4.0 and needs to be updated.
+
+### Custom Entities
+
 Qodot can be extended to spawn custom nodes for each entity in a `.map` file.
 
 To do this, subclass `QodotEntityMapper` and override its `QodotEntityMapper::spawn_node_for_entity(entity: QuakeEntity) -> Node` method.
