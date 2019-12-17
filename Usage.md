@@ -14,6 +14,4 @@ Any Quake-compatible map editor can be used to generate *.map* files, but [Trenc
 
 Qodot can also be used to generate maps at runtime, allowing an exported game to load levels prepared without need of the Godot editor.
 
-To load a map at runtime, create an instance of the `QuakeMapReader` class from GDScript and call its `QuakeMapReader::read_map_file(file: File) -> QuakeMap` method.
-
-To convert the QuakeMap instance into usable level geometry, pass it into `QodotMap::set_map(map: QuakeMap)`.
+To load a map at runtime, simply set the appropriate properties on a QodotMap node, then invoke its `set_reload()` method.
