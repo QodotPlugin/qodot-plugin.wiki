@@ -87,7 +87,7 @@ By using the entity and brush keys made available to build steps, many nodes can
 
 ## Spawning game-specific entities
 
-The most common use-case for extending Qodot's build system is to spawn game-specific nodes based on the `classname` property of entities in a `.map` file. Examples include enemies, weapon pickups, doors, moving platforms, among many other possibilities depending on the type of game you're building.
+The most common use-case for extending Qodot's build system is to spawn game-specific nodes based on the `classname` property of entities in a `.map` file. Examples include enemies, weapon pickups, doors, moving platforms, and many other possibilities depending on the type of game in question.
 
 A working example of this can be found in `addons/qodot/src/build/step/build_nodes/build_entity_spawns.gd`, and inherited or copied as appropriate to create a game-specific entity spawning build step, that would be integrated into Qodot via a custom build step.
 
