@@ -8,7 +8,7 @@ To bring a *.map* file into the editor, add it to your Godot project and it will
 
 After that, click on the Reload property any time you wish to update the map geometry.
 
-Any Quake-compatible map editor can be used to generate *.map* files, but [TrenchBroom](https://github.com/ShiftyAxel/Qodot/wiki/TrenchBroom) is recommended and directly supported.
+More information on QodotMap and its properties can be found on the [QodotMap](https://github.com/ShiftyAxel/Qodot/wiki/QodotMap) page.
 
 # Runtime
 
