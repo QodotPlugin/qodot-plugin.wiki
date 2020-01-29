@@ -45,7 +45,7 @@ Qodot, however, will see the tangent-test.tres ShaderMaterial next to it and use
 
 Material override resources can be any subclass of Material applicable to 3D meshes, the most notable of which are SpatialMaterial and ShaderMaterial.
 
-Unlike the default material specific on the QodotMap, no parameters will be injected into overridden instances - the user is expected to pre-configure these in the editor.
+Unlike the default material specified on the QodotMap, no parameters will be injected into overridden instances - the user is expected to pre-configure these in the editor.
 
 ### Automatic PBR Texturing
 
