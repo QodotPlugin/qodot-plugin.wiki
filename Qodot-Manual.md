@@ -6,16 +6,17 @@ This wiki contains the manual for Qodot. Reading through it will teach you how t
 
 ## Features
 
-- Natively import .map files into Godot and convert them into a usable scene tree
+- Natively import `.map` files into Godot and convert them into a usable scene tree
 - Supports
   - Brush geometry
   - Textures and customized UVs
   - Convex and concave collision volumes
   - Gameplay entities
   - FGD (Forge Game Data) export for custom game definitions
-- Extensible tree population
-  - Leverages the `.map` format's classname and key/value property systems
-  - Spawn and configure custom Godot scenes and scripts based on entities defined in the `.map` editor
+- Configurable scene population
+  - Leverages the map format's classname and key/value property systems
+  - Spawn and configure custom Godot scenes and scripts based on entities defined in the map editor
+  - Define the visual and collision properties of brush entities on a per-classname basis
 - TrenchBroom Integration
   - Simple, intuitive map editor with a strong feature set
   - TrenchBroom game configurations can be exported for tighter workflow integration
